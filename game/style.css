@@ -1,0 +1,33 @@
+/* Neon Rush GP — page chrome around the canvas. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #060913;
+  color: #eaf6ff;
+  font-family: monospace, ui-monospace, monospace;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 10px;
+}
+
+canvas {
+  display: block;
+  border: 2px solid #17c8f5;
+  border-radius: 8px;
+  background: #0a2c22;
+  max-width: 96vw;
+  height: auto;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #8fa8c8;
+}
